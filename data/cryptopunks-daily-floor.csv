@@ -3455,4 +3455,5 @@ date,floor_eth,floor_usd,eth_usd,floor_punk_index,active_asks,source
 2026-12-06,27.9,39949.82,1431.8931838788637,7843,1155,onchain-orderbook
 2026-12-07,27.9,40295.15,1444.2705561709981,7843,1158,onchain-orderbook
 2026-12-08,27.9,39842.87,1428.059960679735,7843,1157,onchain-orderbook
-2026-12-09,28.7,,,239,1157,onchain-orderbook
+2026-12-09,28.7,43323.22,1509.52,239,1159,onchain-orderbook
+2026-12-10,28.5,,,239,1158,onchain-orderbook
